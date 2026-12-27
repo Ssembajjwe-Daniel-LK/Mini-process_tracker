@@ -23,4 +23,4 @@ Ich habe Python mit Streamlit gewählt. Damit habe ich schon Erfahrung, zum Beis
 
 ## KI-Einsatz
 
-Ich habe mir den Ablauf der Anwendung (Anlegen, Anzeigen, Status ändern, Speichern) zuerst selbst überlegt. Für die SQLite-Anbindung habe ich KI genutzt und ihr meine Logik erklärt. Danach habe ich mir jeden Teil des Codes erklären lassen, damit ich ihn im Gespräch sicher erläutern kann. KI ist für mich ein Werkzeug für schnelleren, sauberen Code. Verständnis und Entscheidungen liegen bei mir.
+Ich habe mir den Ablauf der Anwendung (Anlegen, Anzeigen, Status ändern, Speichern) zuerst selbst überlegt. Für die SQLite-Anbindung habe ich KI genutzt und ihr meine Logik erklärt.
