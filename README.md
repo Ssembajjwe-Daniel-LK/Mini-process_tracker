@@ -1,26 +1,31 @@
-# Mini-Prozess-Tracker
+# Mini Process Tracker
 
-Eine kleine Webanwendung zur Verwaltung von Aufgaben eines Prozesses, gebaut mit Python (Streamlit) und SQLite.
+A small web application for managing tasks within a process, built with Python (Streamlit) and SQLite.
 
-## Wie startet man die Anwendung?
+## How to Run the Application
 
-1. Python installieren (falls noch nicht vorhanden).
-2. Abhängigkeit installieren:
-   ```
+1. Install Python (if it is not already installed).
+2. Install the required dependency:
+   ```bash
    pip install streamlit
    ```
-3. Im Projektordner ausführen:
-   ```
+3. Run the following command in the project directory:
+   ```bash
    streamlit run app.py
    ```
-4. Der Browser öffnet sich automatisch (unter `http://localhost:8501`).
+4. The application will automatically open in your browser at `http://localhost:8501`.
 
-Die Daten werden in einer lokalen Datei `tasks.db` (SQLite) gespeichert und bleiben auch nach einem Neustart der Anwendung erhalten.
+The data is stored in a local SQLite database file called `tasks.db` and remains available even after restarting the application.
 
-## Entscheidungen
+## Design Decisions
 
-Ich habe Python mit Streamlit gewählt. Damit habe ich schon Erfahrung, zum Beispiel aus einem eigenen RAG-Projekt. Für die Datenspeicherung nutze ich SQLite. Das braucht keine extra Installation und speichert alles in einer einzigen Datei. Die Logik ist einfach aufgebaut, und zwar vier kleine Funktionen für die Datenbank (Tabelle anlegen, Aufgabe hinzufügen, Aufgaben lesen, Status ändern). Der Rest ist die Streamlit-Oberfläche. Der Status-Ablauf (offen -> in Arbeit -> erledigt) ist über eine einfache Zuordnung geregelt, die den nächsten Status zeigt.
+I chose Python with Streamlit because I already have experience working with it, for example through my own RAG project.For data storage, I used SQLite because it requires no separate installation and stores everything in a single file.
+The application logic is kept simple and is organised into four small database functions: creating the table, adding tasks, retrieving tasks, and updating task statuses.
 
-## KI-Einsatz
+The rest of the application consists of the Streamlit user interface. The status workflow (Open → In Progress → Completed) is implemented using a simple mapping that determines the next status.
 
-Ich habe mir den Ablauf der Anwendung (Anlegen, Anzeigen, Status ändern, Speichern) zuerst selbst überlegt. Für die SQLite-Anbindung habe ich KI genutzt und ihr meine Logik erklärt.
+## Use of AI
+
+I first designed the application's workflow myself, including task creation, displaying tasks, changing their status, and saving the data.
+
+I then used AI assistance for the SQLite integration, explaining my planned application logic so that the database implementation would follow my design.
